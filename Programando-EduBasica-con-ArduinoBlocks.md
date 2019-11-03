@@ -2,6 +2,6 @@ EDUBASICA es una tarjeta de prototipado rápido para conectar a Arduino y aprend
 
 EduBasica incluye componentes electrónicos básicos para realizar prácticas y proyectos científicos-tecnológicos.
 
-<a href="" target="_blank"><img width="400" height="300" border="0" align="center" src="https://github.com/leobotmanuel/EduBasica/blob/master/img/edubasica01.jpg  "/></a> [EduBasica](www.practicasconarduino.com)
+<a href="" target="_blank"><img width="400" height="300" border="0" align="center" src="img/edubasica01.jpg  "/></a> [EduBasica](www.practicasconarduino.com)
 
-<a href="" target="_blank"><img width="300" height="250" border="0" align="center" src="https://github.com/leobotmanuel/EduBasica/blob/master/img/Arduino_Uno_-_R3.jpg "/></a> [Arduino](www.arduino.cc)
+<a href="" target="_blank"><img width="300" height="250" border="0" align="center" src="img/Arduino_Uno_-_R3.jpg "/></a> [Arduino](www.arduino.cc)
