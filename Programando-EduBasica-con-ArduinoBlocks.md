@@ -4,3 +4,9 @@ EduBasica incluye componentes electrónicos básicos para realizar prácticas y 
 
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/edubasica01.png)
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/Arduino_Uno_-_R3.png)
+
+El pinout del sistema electrónico programable formado por EduBasica-Arduino se muestra en la siguiente imagen:
+
+![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/EdubasicaQuickStartGuide-2.png)
+
+
