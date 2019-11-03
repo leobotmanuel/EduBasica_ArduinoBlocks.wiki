@@ -1,6 +1,6 @@
 [Inicio](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki)
 
-#Contenidos
+# Contenidos
 
 01. Acceso a ArduinoBlocks.
 02. Conexión EduBasica-Arduino con ArduinoBlocks.
