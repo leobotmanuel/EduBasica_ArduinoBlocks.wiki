@@ -15,5 +15,6 @@ Para programar EduBasica se necesita un entorno de programación (IDE) y conecta
 
 ArduinoBlocks es un IDE online (es necesario estar dado de alta) que permite crear, guardar y compartir proyectos de programación gráfiica por bloques.
 
+# Licencia
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/attribution-share-alike-creative-commons-license.png)
 
