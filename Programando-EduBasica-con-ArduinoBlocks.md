@@ -9,4 +9,11 @@ El pinout del sistema electrónico programable formado por EduBasica-Arduino se 
 
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/EdubasicaQuickStartGuide-2.png)
 
+Para programar EduBasica se necesita un entorno de programación (IDE) y conectar Arduino al ordenador por el puerto USB. El IDE de programación a utilizar es ArduinoBlocks.
+
+![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/comIDE.png)
+
+ArduinoBlocks es un IDE online (es necesario estar dado de alta) que permite crear, guardar y compartir proyectos de programación gráfiica por bloques.
+
+![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/attribution-share-alike-creative-commons-license.png)
 
