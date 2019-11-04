@@ -4,13 +4,14 @@
 
 01. Acceso a ArduinoBlocks.
 02. Conexión EduBasica-Arduino con ArduinoBlocks.
-03. Salidas digitales.
-04. Entrada digital.
-05. Salida analógica.
-06. Entrada analógica.
-07. Salida de potencia.
-08. Control del motor dc.
-09. Control del servomotor.
-10. Control del servomotor de rotación continua.
+03. Sistema de control programable.
+04. Salidas digitales.
+05. Entrada digital.
+06. Salida analógica.
+07. Entrada analógica.
+08. Salida de potencia.
+09. Control del motor dc.
+10. Control del servomotor.
+11. Control del servomotor de rotación continua.
 
 
