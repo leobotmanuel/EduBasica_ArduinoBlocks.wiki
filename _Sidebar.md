@@ -10,8 +10,8 @@
 06. Salida analógica.
 07. Entrada analógica.
 08. Salida de potencia.
-09. Control del motor dc.
-10. Control del servomotor.
-11. Control del servomotor de rotación continua.
+09. Control del servomotor.
+10. Control del servomotor de rotación continua.
+11. Control del motor dc.
 
 
