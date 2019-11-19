@@ -1,7 +1,7 @@
 # Programando EduBasica con ArduinoBlocks
-EDUBASICA es una tarjeta de prototipado rápido para conectar a Arduino y aprender a programar. 
+EDUBASICA es una tarjeta de prototipado rápido para conectar a [Arduino](https://www.arduino.cc/) y aprender a programar. 
 
-EduBasica incluye componentes electrónicos básicos para realizar prácticas y proyectos científicos-tecnológicos.
+[EduBasica](https://edubasica.github.io/) incluye componentes electrónicos básicos para realizar prácticas y proyectos científicos-tecnológicos.
 
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/edubasica01.png)
 
@@ -15,7 +15,7 @@ El pinout del sistema electrónico programable formado por EduBasica-Arduino se 
 
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/EdubasicaQuickStartGuide-2.png)
 
-Para programar EduBasica se necesita un entorno de programación (IDE) y conectar Arduino al ordenador por el puerto USB. El IDE de programación a utilizar es [ArduinoBlocks](http://www.arduinoblocks.com/).
+Para programar [EduBasica](https://edubasica.github.io/) se necesita un entorno de programación (IDE) y conectar [Arduino](https://www.arduino.cc/) al ordenador por el puerto USB. El IDE de programación a utilizar es [ArduinoBlocks](http://www.arduinoblocks.com/).
 
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/comIDE01.png)
 
