@@ -5,11 +5,7 @@ EDUBASICA es una tarjeta de prototipado rápido para conectar a [Arduino](https:
 
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/edubasica01.png)
 
-[EduBasica](https://edubasica.github.io/)
-
 ![](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/blob/master/img/Arduino_Uno_-_R3.png)
-
-[Arduino](https://www.arduino.cc/)
 
 El pinout del sistema electrónico programable formado por EduBasica-Arduino se muestra en la siguiente imagen:
 
