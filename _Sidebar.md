@@ -3,7 +3,7 @@
 # Contenidos
 
 01. [Acceso a ArduinoBlocks.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/01.-Acceso-a-ArduinoBlocks)
-02. Conexión EduBasica-Arduino con ArduinoBlocks.
+02. [Conexión EduBasica-Arduino con ArduinoBlocks.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/02.-Conexion-EduBasica-Arduino-con-ArduinoBlocks)
 03. Sistema de control programable.
 04. Salidas digitales.
 05. Entrada digital.
