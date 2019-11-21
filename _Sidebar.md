@@ -9,7 +9,7 @@
 05. [Salida/Entrada analógica.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/05.--Salida-Entrada-analogica)
 06. [Salida de potencia.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/06.--salida-de-potencia)
 07. [Control del servomotor.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/07.--Control-del-servomotor)
-08. Control del servomotor de rotación continua.
+08. [Control del servomotor de rotación continua.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/08.--Control-del-servomotor-de-rotacion-continua)
 09. Control del motor dc.
 
 
