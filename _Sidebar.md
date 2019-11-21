@@ -10,6 +10,6 @@
 06. [Salida de potencia.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/06.--salida-de-potencia)
 07. [Control del servomotor.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/07.--Control-del-servomotor)
 08. [Control del servomotor de rotación continua.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/08.--Control-del-servomotor-de-rotacion-continua)
-09. Control del motor dc.
+09. [Control del motor DC.](https://github.com/leobotmanuel/EduBasica_ArduinoBlocks/wiki/09.--Control-de-motor-DC)
 
 
